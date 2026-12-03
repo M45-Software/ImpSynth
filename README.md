@@ -22,11 +22,14 @@ behavior.
 
 ## Install
 
-Requires Go 1.27.4 or later.
+The [v0.1.3 release](https://github.com/M45-Software/ImpSynth/releases/tag/v0.1.3)
+requires Go 1.25 or later.
 
 ```bash
-go get github.com/Distortions81/impsynth
+go get github.com/Distortions81/impsynth@v0.1.3
 ```
+
+Building from the `main` branch requires Go 1.27.4 or later.
 
 ## Usage
 
